@@ -1,9 +1,3 @@
-# ⚠️ Telif ve Kullanım Hakkı
-
-**Alisa isminin, profil resminin, tüm kod yapısının ve içeriğinin izinsiz kullanılması, çoğaltılması, dağıtılması veya kopyalanması yasaktır.** Alisa, özgün bir yapıya sahip olup tüm hakları geliştiricisine aittir. Bu botun ismini veya görsel materyallerini izinsiz kullanan kişi veya kuruluşlara karşı yasal işlem başlatma hakkı saklıdır. Lütfen adil kullanıma ve emeğe saygı gösteriniz.
-
----
-
 # 🌟 Alisa Discord Bot
 
 ****Alisa**, *gelişmiş moderasyon sistemleri*, *butonlu kayıt yapısı*, *otomatik yönetim araçları* ve *eğlence komutlarıyla* donatılmış kapsamlı bir Discord botudur.** Sunucuların günlük yönetimini kolaylaştırmakla kalmaz, aynı zamanda topluluk etkileşimini artıran araçlar sunar. Özellikle büyük topluluklar için geliştirilen bu bot, *ayarların %100 özelleştirilebilir olması*, *detaylı analizler sunması*, *yetkilendirme sisteminin ince ayarlanabilir olması* gibi nedenlerle diğer botlardan sıyrılır. Hem *slash komut* hem de *prefix komut* desteklemesi sayesinde, her tür kullanıcıya uygun bir deneyim sağlar.
